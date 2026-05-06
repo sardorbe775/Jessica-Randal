@@ -1,0 +1,50 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.profile{
+    max-width: 400px ;
+    margin: 50px auto ;
+    padding: 20px ;
+    border: 1px solid #ccc ;
+    border-radius: 10px ;
+    text-align: center ;
+    font-family: Arial, sans-serif ;
+    background-color: black ;
+}
+.profile-image{
+    border-radius: 50% ;
+}
+.profile-name{
+    font-size: 24px ;
+    font-weight: bold ;
+    margin: 10px 0 ;
+    color: white;
+}
+.profile-location{
+    color: green ;
+}
+.profile-title{
+    font-style: italic ;
+    margin: 10px 0 ;
+    color: white;
+}
+.profile-links{
+    margin-top: 15px ;
+    display: flex;
+    justify-content: space-around;
+}
+.profile-link ul{
+    list-style-type: none ;
+    padding: 0 ;
+}
+.profile-link {
+    text-decoration: none ;
+    color: white   ;
+    font-weight: bold ;
+}
+.profile-link:hover {
+    text-decoration: underline ;
+    color: yellow ;
+}
